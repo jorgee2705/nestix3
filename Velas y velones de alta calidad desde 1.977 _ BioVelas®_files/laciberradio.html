@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)https://reproductorweb.com/user/laciberradio -->
+<html lang="es" style="color:#ffffff;font-weight:bold;font-family:&#39;Montserrat&#39;,sans-serif;overflow:hidden;background-color:transparent"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="licensia" content="/licensia/laciberradio">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<meta property="og:title" content="Escucha La Ciber Radio 94.2 Fm">
+<meta property="og:description" content="Reproductor HTML5 powered by WWW.EJESERVER.COM">
+<meta property="og:url" content="https://reproductorweb.com/user/laciberradio">
+<meta property="fb:app_id" content="557137587673470"><meta property="og:type" content="music.radio_station">
+<meta property="og:site_name" content="Escucha La Ciber Radio 94.2 Fm">
+<meta property="og:image" content="https://reproductorweb.com/upload/laciberradio.png">
+<meta name="keywords" content="La Ciber Radio 94.2 Fm, La Ciber Radio 94.2 Fm internet radio, La Ciber Radio 94.2 Fm online radio">
+<title>La Ciber Radio 94.2 Fm</title>
+<link rel="stylesheet" type="text/css" href="./share.css">
+<link rel="stylesheet" type="text/css" href="./estilo3.css">
+<link rel="shortcut icon" href="https://reproductorweb.com/upload/laciberradio.png" type="image/x-icon">
+<link rel="stylesheet" type="text/css" href="./css">
+<link rel="canonical" href="https://reproductorweb.com/user/laciberradio">
+<script type="text/javascript" src="./jquery-3.6.0.min.js.descarga"></script>
+<script type="text/javascript" src="./jquery.ejeserverplayer.js.descarga"></script>
+<script type="text/javascript" src="./mrp.ejeserverplayer.js.descarga"></script>
+</head>
+<body>
+<div class="EjeServerPlayer" id="EjeServerPlayer-laciberradio" itemtype="http://schema.org/RadioStation" role="application" aria-label="media player"><div class="cover" style=""></div><div class="title" id="title" style="">La Ciber Radio 94.2 Fm</div><div class="subtitle" style="">Al Aire</div><div class="mute-button"></div><div class="power-button"></div><div class="mute-button.on"></div><div class="power-button.on"></div><div class="like" style="display: none;"></div><div class="unlike" style="display: none;"></div><div class="volume"><div class="slider" style="width: 100%;"></div></div><div class="menuButton" id="overlay-menu"></div><div class="overlay overlay-data">
+	<ul><li class="facebook-button"></li>
+	<li class="twitter-button"></li>
+	<li class="youtube-button"></li>
+	<li class="tumblr-button"></li><li class="overlay-close"></li></ul>
+  </div><div class="radio-logo" style="background-image: url(/upload/laciberradio.png)"></div><div id="embed" class="embed" style="cursor: pointer;"></div><div id="popup" class="popup" style="cursor: pointer;"></div><div class="player1" id="jp_jplayer_1" style="width: 0px; height: 0px;"><img id="jp_poster_1" style="width: 0px; height: 0px; display: none;"><audio id="jp_audio_1" preload="none"></audio></div></div><script>
+      	$(document).ready(function() {
+      		$('#popup').css('cursor', 'pointer')
+      			.click(function(e) {
+      			e.preventDefault();
+      			var player = $(document).find('.EjeServerPlayer');
+      			window.open(location.href, '', 
+      				'resizable=no,status=no,location=no,toolbar=no,menubar=no,fullscreen=no,scrollbars=no,directories=no,dependent=no,width='
+      				+player.width()+',height='+player.height()); 
+      			ejeserverplayer_instances[0].switchPower(false); 
+      			return false;
+      		});
+			$('#embed').css('cursor', 'pointer')
+      			.click(function(e) {
+      			e.preventDefault();
+      			var player = $(document).find('.EjeServerPlayer');
+      			window.open('/embed.php?ancho='+player.width()+'&alto='+player.height()+'&url='+location.href, '','resizable=no,status=no,location=no,toolbar=no,menubar=no,fullscreen=no,scrollbars=no,directories=no,dependent=no,width=350,height=370'); 
+      			return false;
+      		});
+     	});
+		$( '#overlay-menu' ).click(function() {
+			$( '.overlay' ).addClass
+			('overlay-open');
+			});
+		$( '.overlay-close' ).click(function() {
+			$( '.overlay' ).removeClass
+			( 'overlay-open' ); 
+			});
+      </script>
+</body></html>
